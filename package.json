@@ -1,0 +1,36 @@
+{
+  "name": "dairy-erp-system",
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Smart Dairy & Milk Cooperative Management ERP System with FAT/SNF Pricing, POS Counter, Production & Nepali Calendar",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "build": "node build.js",
+    "build:client": "node build.js",
+    "postinstall": "node build.js",
+    "dev": "node run.js",
+    "server": "node server/server.js",
+    "client": "npm run dev --prefix client"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "multer": "^2.5.0",
+    "xlsx": "^0.18.5"
+  },
+  "keywords": [
+    "dairy",
+    "milk-collection",
+    "cooperative",
+    "nepal-dairy",
+    "fat-snf",
+    "pos",
+    "erp"
+  ],
+  "author": "Dairy ERP Team",
+  "license": "MIT"
+}
