@@ -1,0 +1,72 @@
+{
+  "tenantId": 4,
+  "name": "amresh-dairy",
+  "organizationName": "Amresh Dairy",
+  "units": [
+    {
+      "id": 1,
+      "name": "Litre",
+      "nameInNepali": "लिटर",
+      "code": "L",
+      "isDeleted": false
+    },
+    {
+      "id": 2,
+      "name": "Kilogram",
+      "nameInNepali": "किलो",
+      "code": "KG",
+      "isDeleted": false
+    },
+    {
+      "id": 3,
+      "name": "Packet",
+      "nameInNepali": "प्याकेट",
+      "code": "PKT",
+      "isDeleted": false
+    },
+    {
+      "id": 4,
+      "name": "Pouch",
+      "nameInNepali": "पाउच",
+      "code": "PCH",
+      "isDeleted": false
+    }
+  ],
+  "products": [],
+  "productStocks": [],
+  "customers": [],
+  "milkFatSnfConfig": {
+    "id": 1,
+    "buyingFatPrice": 7.5,
+    "buyingSnfPrice": 4,
+    "sellingFatPrice": 9,
+    "sellingSnfPrice": 5,
+    "sellingPrice": 90,
+    "lastTimeUpdatedUtms": 1794643746540
+  },
+  "milkCollections": [],
+  "milkCollectionPayments": [],
+  "orders": [],
+  "futureOrders": [],
+  "productionBatches": [],
+  "purchases": [],
+  "stockMovements": [],
+  "expenses": [],
+  "customerPayments": [],
+  "cashBankLedgers": [],
+  "auditLogs": [],
+  "branches": [
+    {
+      "id": 1,
+      "code": "BR-01",
+      "name": "Main Collection Center",
+      "nameInNepali": "मुख्य संकलन केन्द्र",
+      "address": "Kathmandu, Nepal",
+      "phone": "9841000000",
+      "inCharge": "Amresh Raut",
+      "isDefault": true,
+      "isActive": true,
+      "createdAtUtms": 1795859860559
+    }
+  ]
+}
